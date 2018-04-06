@@ -16,4 +16,4 @@ within the image (i.e. by Kafka)
 
 ## Run phase
 
-Todo image
+![run-phase](https://github.com/Technolords/docker-kafka/blob/master/github/images/docker-run.png)
