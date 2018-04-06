@@ -3,7 +3,7 @@
 #### Index
 - [Introduction](https://github.com/Technolords/docker-kafka/wiki#introduction)
 - [Build phase](https://github.com/Technolords/docker-kafka/wiki#build-phase)
-- Run phase
+- [Run phase](https://github.com/Technolords/docker-kafka/wiki#run-phase)
 
 ## Introduction
 
