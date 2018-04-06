@@ -1,7 +1,7 @@
 # Docker image for Kafka
 
 #### Index
-- Introduction
+- [Introduction](https://github.com/Technolords/docker-kafka/wiki#introduction)
 - Build phase
 - Run phase
 
