@@ -12,7 +12,7 @@ within the image (i.e. by Kafka)
 
 ## Build phase
 
-Todo image
+![build-phase](https://github.com/Technolords/docker-kafka/blob/master/github/images/docker-build.png)
 
 ## Run phase
 
