@@ -40,4 +40,10 @@ variables, the *DockerRun* utility takes care of this.
 
 The first time it will copy property files in the *config* folder so
 Kafka can run. In doing so, the *server.properties* will be generated
-with sensible defaults
+with sensible defaults.
+
+Subsequent times the container is started it skip the initialization phase
+but it will merge environment variables in the *server.properties* file.
+Not that this step is also done in the first time together with the initialization.
+
+For environment variables to be picked up, they must be prefixed with `KAFKA.`
